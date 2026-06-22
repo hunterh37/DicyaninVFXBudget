@@ -1,0 +1,36 @@
+name: DicyaninVFXBudgetDemo
+options:
+  bundleIdPrefix: com.dicyanin
+  deploymentTarget:
+    visionOS: "2.0"
+  createIntermediateGroups: true
+
+packages:
+  DicyaninVFXBudget:
+    path: ..
+
+targets:
+  DicyaninVFXBudgetDemo:
+    type: application
+    platform: visionOS
+    deploymentTarget: "2.0"
+    sources:
+      - path: DemoApp/Sources
+    dependencies:
+      - package: DicyaninVFXBudget
+        product: DicyaninVFXBudget
+    info:
+      path: DemoApp/Info.plist
+      properties:
+        CFBundleDisplayName: VFX Budget Demo
+        UIApplicationSceneManifest:
+          UIApplicationPreferredDefaultSceneSessionRole: UIWindowSceneSessionRoleApplication
+          UIApplicationSupportsMultipleScenes: true
+        UILaunchScreen: {}
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: false
+        PRODUCT_BUNDLE_IDENTIFIER: com.dicyanin.vfxbudget.demo
+        TARGETED_DEVICE_FAMILY: "7"
+        SWIFT_VERSION: "6.0"
+        CODE_SIGNING_ALLOWED: false
